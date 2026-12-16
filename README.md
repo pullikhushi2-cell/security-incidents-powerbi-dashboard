@@ -9,17 +9,17 @@ A 3-page Power BI dashboard that analyses 1,500 security incidents from 2025: ho
 ### 1. Overview
 KPI cards, severity split, incident status, monthly incident trend and the share of incidents fixed on time.
 
-![Overview](images/page1-overview.png)
+![Overview](page1-overview.png)
 
 ### 2. Threat Analysis
 Incidents by type, by department and by how they were detected.
 
-![Threat Analysis](images/page2-threat-analysis.png)
+![Threat Analysis](page2-threat-analysis.png)
 
 ### 3. Response & Team
 Incidents and average fix time by month, plus a team scorecard.
 
-![Response and Team](images/page3-response-team.png)
+![Response and Team](page3-response-team.png)
 
 ## Key findings
 
@@ -57,7 +57,7 @@ Power BI Desktop, Power Query, DAX, Excel.
 
 - `Security_Incident_Dashboard_Khushi_Pulli_v2.pbix`: the Power BI report (open with Power BI Desktop)
 - `Security_Incidents_PowerBI.xlsx`: the source data
-- `images/`: dashboard screenshots
+- `page1-overview.png`, `page2-threat-analysis.png`, `page3-response-team.png`: dashboard screenshots
 
 ## Author
 
